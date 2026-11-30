@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" id="logo-playhub" aria-label="PlayHub Official Logo">
+  <path d="M30 38C40 23 68 20 87 33C106 46 112 71 97 90C82 109 51 111 33 96C15 81 20 53 30 38Z" fill="#0055FF"/>
+  <path d="M74 16L34 67H63L53 112L97 58H68L74 16Z" fill="#03163D" fill-opacity="0.72" transform="translate(4, 5)"/>
+  <path d="M74 16L34 67H63L53 112L66 63L74 16Z" fill="#FFC107"/>
+  <path d="M74 16L66 63L53 112L97 58H68L74 16Z" fill="#E69D00"/>
+</svg>
