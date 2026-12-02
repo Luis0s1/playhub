@@ -22,7 +22,7 @@
     {
       "src": "icons/logo.svg",
       "sizes": "16x16 32x32 48x48 128x128 192x192 512x512",
-      "type": "image/png",
+      "type": "image/svg",
       "purpose": "any maskable"
     }
   ],
