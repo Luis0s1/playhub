@@ -10,7 +10,7 @@
   "theme_color": "#0f172a",
   "action": {
     "default_title": "Abrir PlayHub",
-    "default_icon": "icon.png"
+    "default_icon": "logo.svg"
   },
   "background": {
     "service_worker": "background.js"
