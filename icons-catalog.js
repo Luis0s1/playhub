@@ -7,7 +7,7 @@
 const PLAYHUB_ICONS_CATALOG = {
     // --- Marca & Logos (Sempre branco no header/sidebar) ---
     logo_playhub: {
-        file: "icons/icon.png",
+        file: "icons/logo.svg",
         fixedImage: true,
         emoji: "",
         svgSimple: "",
