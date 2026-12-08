@@ -1,6 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" id="logo-playhub" aria-label="PlayHub Official Logo">
-  <path d="M30 38C40 23 68 20 87 33C106 46 112 71 97 90C82 109 51 111 33 96C15 81 20 53 30 38Z" fill="#0055FF"/>
-  <path d="M74 16L34 67H63L53 112L97 58H68L74 16Z" fill="#03163D" fill-opacity="0.72" transform="translate(4, 5)"/>
-  <path d="M74 16L34 67H63L53 112L66 63L74 16Z" fill="#FFC107"/>
-  <path d="M74 16L66 63L53 112L97 58H68L74 16Z" fill="#E69D00"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="#09090B" stroke="#0057FF" stroke-opacity="0.35" stroke-width="2" />
+  
+  
+  <path d="M64 22C88.5 22 106 39.2 106 64C106 88.8 87.2 106 63.5 106C39.8 106 22 87.5 22 63.5C22 39.5 39.5 22 64 22Z" fill="#0057FF" />
+  
+  
+  <polygon points="75,20 39,71 63,71 56,112 97,58 72,58" fill="#0B2559" opacity="0.65" />
+  
+  
+  <polygon points="71,16 35,67 59,67 52,108 93,54 68,54" fill="#FFC107" />
 </svg>
